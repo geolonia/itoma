@@ -19,9 +19,9 @@
   },
   "author": "",
   "dependencies": {
-    "@unvt/charites": "^0.1.4",
+    "@unvt/charites": "^2.1.12",
     "commander": "^9.0.0",
-    "express": "^4.17.3",
+    "express": "^4.22.0",
     "express-http-proxy": "^1.6.3",
     "node-fetch": "^2.6.7"
   },
